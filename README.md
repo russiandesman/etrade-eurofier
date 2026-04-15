@@ -126,8 +126,11 @@ the script divides by the rate.
   vest date rate.
 - The cost basis for each ESPP lot is the adjusted cost basis (see below).
 - Gains and losses on share sales go to **Anlage KAP** (Zeile 19/20/23).
-- The tool does not apply the Freistellungsauftrag (EUR 1,000 allowance) -- that
-  is deducted manually when filling in the form (supposedly Zeile 17, to be verified).
+- The tool does not apply the Sparerpauschbetrag (EUR 1,000 per person, EUR 2,000
+  for married couples filing jointly) -- ELSTER applies it automatically, no manual
+  entry needed. Zeilen 16 and 17 of Anlage KAP only report Freistellungsauftrag
+  already consumed at German banks (read from your bank's Steuerbescheinigung;
+  enter 0 if no Freistellungsauftrag was set up).
 - If your tax adviser requires monthly average rates instead of daily rates, use
   the "Result (Monthly)" sheet.
 - (AI advice, not verified) Verify that the vest date in the report matches the date on your payslip --
